@@ -1,2 +1,1 @@
-# cardioheartguard-ai
-predict cardio health analysis
+# HeartGuard-AI
